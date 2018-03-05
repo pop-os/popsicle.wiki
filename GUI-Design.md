@@ -94,6 +94,10 @@ ______________________________________________________________
 |____________________________________________________________|
 ```
 
+- Icon: `process-working-symbolic` (you may need to add a `.spin` class to this)
+- Primary label: `Flashing…` (note the unicode ellipsis)
+- Secondary label: None, unless we get an accurate-enough time remaining, in which case we could do `About 3 mins remaining` or whatever.
+
 ## Success
 
 ```
@@ -110,6 +114,10 @@ ______________________________________________________________
 |                                                            |
 |____________________________________________________________|
 ```
+
+- Icon: `process-completed`
+- Primary label: `Flash complete!`
+- Secondary label: `X drives successfully flashed and ejected. You can unplug and use them now.` If there are errors, we should probably specify that here as well.
 
 # Sketches
 
