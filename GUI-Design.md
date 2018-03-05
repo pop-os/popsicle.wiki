@@ -81,7 +81,6 @@ The Flash action should be styled as `.destructive`, and only be sensitive when 
 
 ## Progress
 
-
 ```
 ______________________________________________________________
 |                                                            |
@@ -96,6 +95,21 @@ ______________________________________________________________
 ```
 
 ## Success
+
+```
+______________________________________________________________
+|                                                            |
+|                          Popsicle               [ Close ]  |
+|____________________________________________________________|
+|                                                            |
+|  ICON  Flash complete!                                     |
+|  ICON                                                      |
+|        3 drives successfully flashed and ejected. You can  |
+|        unplug and use them now.                            |
+|                                                            |
+|                                                            |
+|____________________________________________________________|
+```
 
 # Sketches
 
