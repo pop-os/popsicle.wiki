@@ -61,7 +61,7 @@ ______________________________________________________________
 |  ICON                                                      |
 |        Flashing will erase all data on the selected        |
 |        drives.                                             |
-|        _________________________________________________|  |
+|        __________________________________________________  |
 |        | [ ] Select All                                 |  |
 |        |------------------------------------------------|  |
 |        | [ ] Drive 1                                    |  |
@@ -80,6 +80,20 @@ Then a scrollable list with all detected removable drives, each with their own c
 The Flash action should be styled as `.destructive`, and only be sensitive when one or more drives is selected.
 
 ## Progress
+
+
+```
+______________________________________________________________
+|                                                            |
+|                          Popsicle                          |
+|____________________________________________________________|
+|                                                            |
+|  ICON  Flashing…                                           |
+|  ICON                                                      |
+|        [=================================----------------] |
+|                                                            |
+|____________________________________________________________|
+```
 
 ## Success
 
