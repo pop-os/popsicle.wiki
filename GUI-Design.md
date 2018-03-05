@@ -1,5 +1,3 @@
-# GUI Design 
-
 The GUI should achieve the following linear tasks:
 
 - Choose an image to flash
@@ -14,7 +12,7 @@ While:
 - Feeling at-home in GNOME and Pop!_OS
 - Using standard widgets and patterns
 
-## Spec
+# Spec
 
 The GUI should be styled like a [Gtk Action Dialog](https://developer.gnome.org/hig/stable/dialogs.html.en#action-dialogs).
 
@@ -24,7 +22,7 @@ The suggested forward action at the end of the headerbar should include a `.sugg
 
 The window contents should be in a GTK Stack with a transition type of `SLIDE_LEFT_RIGHT`.
 
-## Sketches
+# Sketches
 
 Here are some rough initial sketches of the flow. Higher-fidelity sketches to come.
 
