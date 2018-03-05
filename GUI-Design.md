@@ -121,7 +121,7 @@ ______________________________________________________________
 
 # Sketches
 
-Here are some rough initial sketches of the flow. Higher-fidelity sketches to come.
+Here are some rough initial sketches of the flow.
 
 ![sketches](https://i.imgur.com/4De6pm6.jpg)
 
