@@ -41,16 +41,43 @@ ______________________________________________________________
 |____________________________________________________________|
 ```
 
-
 - Icon: `application-x-cd-image`
 - Primary label: `Choose an image`
 - Secondary label: `Select the .iso or .img you want to flash. You can also plug your USB drives in now.`
 
 Then a centered button with a label: `Choose Image`
 
-Beneath, a Gtk ComboBox with SHA256, SHA1, MD5, and any other appropriate has types, then a label with the calculated hash.
+Beneath, a Gtk ComboBox with SHA256, SHA1, MD5, and any other appropriate hash types, then a label with the calculated hash.
 
 ## Select Drives
+
+```
+______________________________________________________________
+|                                                            |
+|  [ Cancel ]               Popsicle              [ Flash ]  |
+|____________________________________________________________|
+|                                                            |
+|  ICON  Select drives                                       |
+|  ICON                                                      |
+|        Select the .iso or .img you want to flash. You can  |
+|        also plug your USB drives in now.                   |
+|        _________________________________________________|  |
+|        | [ ] Select All                                 |  |
+|        |------------------------------------------------|  |
+|        | [ ] Drive 1                                    |  |
+|        | [ ] Drive 2                                    |  |
+|        | [ ] Drive 3                                    |  |
+|        |------------------------------------------------|  |
+|____________________________________________________________|
+```
+
+- Icon: `drive-removable-media-usb`
+- Primary label: `Select drives`
+- Secondary label: `Flashing will erase all data on the selected drives.`
+
+Then a scrollable list with all detected removable drives, each with their own checkbox. The list should live-update based on plugging and unplugging drives. At the top of the list, a "Select All" checkbox with a separator in between it and the other options.
+
+The Flash action should be styled as `.destructive`, and only be sensitive when one or more drives is selected.
 
 ## Progress
 
