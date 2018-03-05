@@ -59,8 +59,8 @@ ______________________________________________________________
 |                                                            |
 |  ICON  Select drives                                       |
 |  ICON                                                      |
-|        Select the .iso or .img you want to flash. You can  |
-|        also plug your USB drives in now.                   |
+|        Flashing will erase all data on the selected        |
+|        drives.                                             |
 |        _________________________________________________|  |
 |        | [ ] Select All                                 |  |
 |        |------------------------------------------------|  |
