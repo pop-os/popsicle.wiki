@@ -22,6 +22,40 @@ The suggested forward action at the end of the headerbar should include a `.sugg
 
 The window contents should be in a GTK Stack with a transition type of `SLIDE_LEFT_RIGHT`.
 
+## Choose an Image
+
+```
+______________________________________________________________
+|                                                            |
+|  [ Cancel ]                                      [ Next ]  |
+|____________________________________________________________|
+|                                                            |
+|  ICON  Choose an image                                     |
+|  ICON                                                      |
+|        Select the .iso or .img you want to flash. You can  |
+|        also plug your USB drives in now.                   |
+|                                                            |
+|                      [ Choose Image ]                      |
+|                                                            |
+|            [ SHA256 v ] abcdef1234567899abcdef             |
+|____________________________________________________________|
+```
+
+
+- Icon: `application-x-cd-image`
+- Primary label: `Choose an image`
+- Secondary label: `Select the .iso or .img you want to flash. You can also plug your USB drives in now.`
+
+Then a centered button with a label: `Choose Image`
+
+Beneath, a Gtk ComboBox with SHA256, SHA1, MD5, and any other appropriate has types, then a label with the calculated hash.
+
+## Select Drives
+
+## Progress
+
+## Success
+
 # Sketches
 
 Here are some rough initial sketches of the flow. Higher-fidelity sketches to come.
