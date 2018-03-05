@@ -27,7 +27,7 @@ The window contents should be in a GTK Stack with a transition type of `SLIDE_LE
 ```
 ______________________________________________________________
 |                                                            |
-|  [ Cancel ]                                      [ Next ]  |
+|  [ Cancel ]               Popsicle               [ Next ]  |
 |____________________________________________________________|
 |                                                            |
 |  ICON  Choose an image                                     |
