@@ -54,7 +54,7 @@ Beneath, a Gtk ComboBox with SHA256, SHA1, MD5, and any other appropriate hash t
 ```
 ______________________________________________________________
 |                                                            |
-|  [ Cancel ]               Popsicle              [ Flash ]  |
+|  [ < Back ]               Popsicle              [ Flash ]  |
 |____________________________________________________________|
 |                                                            |
 |  ICON  Select drives                                       |
@@ -78,6 +78,8 @@ ______________________________________________________________
 Then a scrollable list with all detected removable drives, each with their own checkbox. The list should live-update based on plugging and unplugging drives. At the top of the list, a "Select All" checkbox with a separator in between it and the other options.
 
 The Flash action should be styled as `.destructive`, and only be sensitive when one or more drives is selected.
+
+The Back action should be styled with `.back`.
 
 ## Progress
 
