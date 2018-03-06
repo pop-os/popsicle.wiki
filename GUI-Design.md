@@ -37,7 +37,7 @@ ______________________________________________________________
 |                                                            |
 |                      [ Choose Image ]                      |
 |                                                            |
-|            [ SHA256 v ] abcdef1234567899abcdef             |
+|        [ SHA256 v | abcdef1234567899abcdef              ]  |
 |____________________________________________________________|
 ```
 
@@ -47,7 +47,13 @@ ______________________________________________________________
 
 Then a centered button with a label: `Choose Image`
 
-Beneath, a Gtk ComboBox with SHA256, SHA1, MD5, and any other appropriate hash types, then a label with the calculated hash.
+![img_20180306_150848](https://user-images.githubusercontent.com/611168/37061358-7d15bb74-2150-11e8-9e05-825965764ffa.jpg)
+
+Beneath, a grid with a right-aligned `Hash:` label, then a dropdown button linked to an entry.
+
+The dropdown label would be `Type` by default, and the menu would have SHA256, SHA1, MD5, and any other appropriate hash types in it. Selecting a type should change the dropdown label to match the type and begin calculating a hash (to avoid the performance hit of calculating unless the user explicitly wants to, we don't calculate unless the user chooses a type). 
+
+While calculating, we should pack a spinner in the entry's primary icon location. The entry should be non-editable, monospace, and have a width request of the maximum length a hash would be (that way it's predictable and shouldn't resize the window when the has loads.
 
 ## Select Drives
 
