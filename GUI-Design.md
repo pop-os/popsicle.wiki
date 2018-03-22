@@ -60,7 +60,7 @@ While calculating, we should pack a spinner in the entry's primary icon location
 ```
 ______________________________________________________________
 |                                                            |
-|  [ < Back ]               Popsicle              [ Flash ]  |
+|  [ ← Back ]               Popsicle              [ Flash ]  |
 |____________________________________________________________|
 |                                                            |
 |  ICON  Select drives                                       |
@@ -85,7 +85,7 @@ Then a scrollable list with all detected removable drives, each with their own c
 
 The Flash action should be styled as `.destructive`, and only be sensitive when one or more drives is selected.
 
-The Back action should be styled with `.back`.
+The Back action should be styled with `.back-button`.
 
 ## Progress
 
