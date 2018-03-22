@@ -1,1 +1,1 @@
-Welcome to the muff wiki!
+Welcome to the Popsicle wiki!
